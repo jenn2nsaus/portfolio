@@ -103,11 +103,17 @@
       max-width: 760px; font-size: clamp(3.4rem, 8vw, 6.8rem);
       line-height: .99; letter-spacing: -.075em; font-weight: 800;
     }
-    h1 .name-accent {
-      color: transparent;
-      background: var(--rainbow);
-      -webkit-background-clip: text; background-clip: text;
-    }
+  h1 .name-accent {
+  color: transparent;
+  background: linear-gradient(
+    110deg,
+    #00B0BF 0%,
+    #9ACD32 52%,
+    #F9E958 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+}
     .hero-subtitle {
       margin: 25px 0 13px; max-width: 620px;
       font: 600 clamp(1.1rem, 2.2vw, 1.45rem)/1.4 var(--display);
