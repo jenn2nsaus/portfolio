@@ -225,19 +225,48 @@
     .skill-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; color: var(--muted); font-size: 14px; }
     .skill-card li { display: flex; gap: 9px; }
     .skill-card li::before { content: "↗"; color: var(--orange); font-size: 12px; }
-    .closing {
-      display: flex; justify-content: space-between; align-items: center; gap: 30px;
-      margin: 45px 0 70px; padding: 32px; border-radius: 20px;
-      background: linear-gradient(120deg, #30383A 0%, #3D494B 100%); color: white;
-    }
-    .closing h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); letter-spacing: -.055em; }
-    .closing p { margin-top: 7px; color: #E5E9E8; font-size: 14px; }
-    .closing .button { flex: 0 0 auto; background: var(--yellow); color: var(--ink); }
-    footer {
-      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px;
-      padding: 22px 0 32px; border-top: 1px solid var(--line);
-      color: var(--muted); font: 10px var(--mono); letter-spacing: .06em; text-transform: uppercase;
-    }
+  
+.closing {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin: 45px 0 70px;
+  padding: 32px;
+  border-radius: 20px;
+  background: linear-gradient(
+    115deg,
+    #EFF8F3 0%,
+    #F8F8E9 55%,
+    #FFF1F6 100%
+  );
+  border: 1px solid #E6E2D9;
+  color: var(--ink);
+}
+
+.closing h2 {
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  letter-spacing: -.055em;
+}
+
+.closing p {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.closing .button {
+  flex: 0 0 auto;
+  background: var(--teal);
+  color: white;
+  border: none;
+}
+
+.closing .button:hover {
+  background: #0095A2;
+  box-shadow: 0 8px 20px rgba(0, 176, 191, .18);
+}
+
     footer a { text-decoration: none; }
     footer a:hover { color: var(--teal); }
 
